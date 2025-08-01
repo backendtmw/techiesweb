@@ -1,0 +1,40 @@
+.horizontal-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; /* smooth snap */
+  cursor: grab; /* show grab cursor */
+}
+
+.horizontal-scroll-container:active {
+  cursor: grabbing; /* grab cursor while dragging */
+}
+
+.horizontal-scroll-container > * {
+  scroll-snap-align: start;
+  flex: 0 0 auto; /* fix width */
+  min-width: 300px; 
+}
+
+.no-select {
+  user-select: none;
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE10+/Edge */
+}
+
+.horizontal-scroll-container {
+  overflow-x: scroll; /* always show scrollbar */
+  scrollbar-width: auto; /* Firefox */
+  -webkit-overflow-scrolling: touch; /* smooth scrolling on iOS */
+}
+
+.horizontal-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.horizontal-scroll-container {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}

@@ -1,0 +1,8 @@
+<div *ngFor="let card of serviceCards" class="service-card flex flex-col md:flex-row justify-center md:items-center lg:w-[45%] md:w-[60%] sm:w-[80%] w-full">
+    <span>
+        <div [innerHTML]="card.svg"></div>
+    </span>
+    <span>
+        <p class="text-[18px] font-Gilroy leading-[21.6px] font-[400] text-[#808080]">   {{ card.desc }} <strong class="text-black"> {{ card.strong }}</strong> {{ card.redesc }} </p>
+    </span>
+</div>

@@ -1,0 +1,10 @@
+<section class="logo-strip">
+  <div class="logo-strip__track">
+    <div class="logo-strip__group">
+      <img *ngFor="let logo of logos" [src]="logo.src" [alt]="logo.alt" loading="lazy" class="logo-strip__logo" />
+    </div>
+    <div class="logo-strip__group">
+      <img *ngFor="let logo of logos" [src]="logo.src" [alt]="logo.alt" loading="lazy" class="logo-strip__logo" />
+    </div>
+  </div>
+</section>

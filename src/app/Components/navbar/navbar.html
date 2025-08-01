@@ -1,0 +1,126 @@
+<nav #navbar class="sticky top-0 z-50 bg-white transition-border border-[#FFF] duration-300" [class.border-b]="isSticky"
+    [class.border-gray-200]="isSticky">
+    <div class="container max-w-[82rem] mx-auto px-4 sm-px-0">
+        <div class="flex justify-between items-center py-5 sm:py-8 md:py-6.5 lg:py-5.5">
+    
+            <!-- Logo -->
+            <div class="w-[70%] sm:w-[40%] min-[890px]:!w-[26%] lg:!w-[20%]">
+                <svg width="45%" height="50%" viewBox="0 0 88 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_2916_22640)">
+                        <path
+                            d="M23.356 1.61133H18.5986V14.2658H21.471V10.2887H23.356C25.8334 10.2887 27.7543 8.35436 27.7543 5.95001C27.7543 3.54566 25.8334 1.61133 23.356 1.61133ZM23.356 7.57701H21.471V4.323H23.356C24.2357 4.323 24.882 5.02804 24.882 5.95001C24.882 6.87197 24.2357 7.57701 23.356 7.57701Z"
+                            fill="#1E1E1E"></path>
+                        <path
+                            d="M35.0761 5.22689V10.1621C35.0761 11.4457 34.3939 12.0242 33.4065 12.0242C32.5448 12.0242 31.8447 11.4999 31.8447 10.3791V5.22689H29.1518V10.7768C29.1518 13.2173 30.6957 14.5189 32.5089 14.5189C33.6938 14.5189 34.5914 14.085 35.0761 13.4161V14.2658H37.7689V5.22689H35.0761Z"
+                            fill="#1E1E1E"></path>
+                        <path
+                            d="M42.6162 6.83582V5.22689H39.9234V14.2658H42.6162V10.1802C42.6162 8.39051 44.196 7.93857 45.3091 8.11934V5.04611C44.1781 5.04611 42.9753 5.62461 42.6162 6.83582Z"
+                            fill="#1E1E1E"></path>
+                        <path
+                            d="M49.4402 6.83582V5.22689H46.7474V14.2658H49.4402V10.1802C49.4402 8.39051 51.02 7.93857 52.1331 8.11934V5.04611C51.0021 5.04611 49.7993 5.62461 49.4402 6.83582Z"
+                            fill="#1E1E1E"></path>
+                        <path
+                            d="M63.4452 5.22689L62.1526 10.0717L60.7523 5.22689H58.239L56.8387 10.0717L55.5461 5.22689H52.6738L55.5461 14.2658H58.0595L59.4957 9.43902L60.9318 14.2658H63.4452L66.3176 5.22689H63.4452Z"
+                            fill="#1E1E1E"></path>
+                        <path
+                            d="M69.6208 10.831H75.9939C76.0657 10.4875 76.1016 10.126 76.1016 9.74635C76.1016 7.0166 74.1627 4.9738 71.5417 4.9738C68.7052 4.9738 66.7664 7.05275 66.7664 9.74635C66.7664 12.4399 68.6693 14.5189 71.7392 14.5189C73.4446 14.5189 74.7731 13.8862 75.6528 12.6569L73.4985 11.4095C73.1394 11.8072 72.5111 12.0965 71.7751 12.0965C70.7877 12.0965 69.9619 11.7711 69.6208 10.831ZM69.5669 8.8063C69.8183 7.88433 70.5005 7.37815 71.5237 7.37815C72.3316 7.37815 73.1394 7.75779 73.4267 8.8063H69.5669Z"
+                            fill="#1E1E1E"></path>
+                        <path
+                            d="M83.1762 4.9738C81.9734 4.9738 81.0937 5.38959 80.5013 6.07655V1.61133H77.8085V14.2658H80.5013V13.4161C81.0937 14.1031 81.9734 14.5189 83.1762 14.5189C85.528 14.5189 87.4668 12.4399 87.4668 9.74635C87.4668 7.05275 85.528 4.9738 83.1762 4.9738ZM82.6376 11.9518C81.3989 11.9518 80.5013 11.1022 80.5013 9.74635C80.5013 8.39051 81.3989 7.54085 82.6376 7.54085C83.8764 7.54085 84.774 8.39051 84.774 9.74635C84.774 11.1022 83.8764 11.9518 82.6376 11.9518Z"
+                            fill="#1E1E1E"></path>
+                        <path d="M8.57847 16L15.768 0H13.1192L5.92969 16H8.57847Z" fill="#1E1E1E"></path>
+                        <path d="M2.61249 16L9.70354 0H7.09105L0 16H2.61249Z" fill="#1E1E1E"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_2916_22640">
+                            <rect width="88" height="16" fill="white"></rect>
+                        </clipPath>
+                    </defs>
+                </svg>
+            </div>
+    
+            <!-- Desktop Nav -->
+            <ul
+                class="hidden min-[890px]:flex space-x-10 font-Manrope text-gray-700 font-semibold justify-center text-[15px] w-[50%]">
+                <li *ngFor="let item of navLinks">
+                    <a [routerLink]="item.link" class="relative group">
+                        <span class="transition-colors duration-300">{{ item.label }}</span>
+                        <span
+                            class="absolute left-0 bottom-0 w-0 h-[1px] bg-[#9e3bf8] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+                </li>
+            </ul>
+    
+            <!-- Request a Quote button -->
+            <div class="hidden min-[890px]:flex w-[30%] justify-end">
+                <button
+                    class="flex items-end gap-3 font-Manrope font-semibold bg-transparent text-gray-900  transition-colors duration-300 text-[15px] cursor-pointer"
+                    aria-label="Request a Quote">
+                    <span class="hover:text-[#9e3bf8]">
+                        <svg class="w-5.5 h-5.5 transition-colors duration-300" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+                            <g clip-path="url(#clip0_1652_9159)">
+                                <path
+                                    d="M14.003 2H13.997C7.3805 2 2 7.382 2 14C2 16.625 2.846 19.058 4.2845 21.0335L2.789 25.4915L7.4015 24.017C9.299 25.274 11.5625 26 14.003 26C20.6195 26 26 20.6165 26 14C26 7.3835 20.6195 2 14.003 2ZM20.9855 18.9455C20.696 19.763 19.547 20.441 18.6305 20.639C18.0035 20.7725 17.1845 20.879 14.4275 19.736C10.901 18.275 8.63 14.6915 8.453 14.459C8.2835 14.2265 7.028 12.5615 7.028 10.8395C7.028 9.1175 7.9025 8.279 8.255 7.919C8.5445 7.6235 9.023 7.4885 9.482 7.4885C9.6305 7.4885 9.764 7.496 9.884 7.502C10.2365 7.517 10.4135 7.538 10.646 8.0945C10.9355 8.792 11.6405 10.514 11.7245 10.691C11.81 10.868 11.8955 11.108 11.7755 11.3405C11.663 11.5805 11.564 11.687 11.387 11.891C11.21 12.095 11.042 12.251 10.865 12.47C10.703 12.6605 10.52 12.8645 10.724 13.217C10.928 13.562 11.633 14.7125 12.671 15.6365C14.0105 16.829 15.0965 17.21 15.485 17.372C15.7745 17.492 16.1195 17.4635 16.331 17.2385C16.5995 16.949 16.931 16.469 17.2685 15.9965C17.5085 15.6575 17.8115 15.6155 18.1295 15.7355C18.4535 15.848 20.168 16.6955 20.5205 16.871C20.873 17.048 21.1055 17.132 21.191 17.2805C21.275 17.429 21.275 18.1265 20.9855 18.9455Z"
+                                    fill="currentColor" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_1652_9159">
+                                    <rect width="24" height="24" fill="white" transform="translate(2 2)"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </span>
+                    <span class="hover:text-[#9e3bf8]">
+                        Request a Quote
+                    </span>
+                </button>
+            </div>
+    
+            <!-- Mobile Menu Button -->
+            <button class="min-[890px]:hidden" (click)="isMenuOpen = !isMenuOpen" aria-label="Toggle Menu">
+                <svg *ngIf="!isMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+                <svg *ngIf="isMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+    
+        <!-- Mobile Dropdown Menu -->
+        <div *ngIf="isMenuOpen"
+            class="!min-[890px]:hidden px-4 pb-4 space-y-4 bg-white shadow-md transition-all duration-300 ease-in-out absolute left-0 h-[100vh] w-full">
+            <ul class="flex flex-col font-Manrope font-semibold text-gray-700 space-y-3">
+                <li *ngFor="let item of navLinks">
+                    <a [routerLink]="item.link" (click)="isMenuOpen = false"
+                        class="block w-full py-2 border-b border-gray-100 hover:text-[#9e3bf8]">
+                        {{ item.label }}
+                    </a>
+                </li>
+                <li>
+                    <button class="flex items-center gap-2 text-gray-900 hover:text-[#9e3bf8] font-semibold"
+                        (click)="isMenuOpen = false">
+                        <svg class="w-5.5 h-5.5 transition-colors duration-300" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+                            <g clip-path="url(#clip0_1652_9159)">
+                                <path
+                                    d="M14.003 2H13.997C7.3805 2 2 7.382 2 14C2 16.625 2.846 19.058 4.2845 21.0335L2.789 25.4915L7.4015 24.017C9.299 25.274 11.5625 26 14.003 26C20.6195 26 26 20.6165 26 14C26 7.3835 20.6195 2 14.003 2ZM20.9855 18.9455C20.696 19.763 19.547 20.441 18.6305 20.639C18.0035 20.7725 17.1845 20.879 14.4275 19.736C10.901 18.275 8.63 14.6915 8.453 14.459C8.2835 14.2265 7.028 12.5615 7.028 10.8395C7.028 9.1175 7.9025 8.279 8.255 7.919C8.5445 7.6235 9.023 7.4885 9.482 7.4885C9.6305 7.4885 9.764 7.496 9.884 7.502C10.2365 7.517 10.4135 7.538 10.646 8.0945C10.9355 8.792 11.6405 10.514 11.7245 10.691C11.81 10.868 11.8955 11.108 11.7755 11.3405C11.663 11.5805 11.564 11.687 11.387 11.891C11.21 12.095 11.042 12.251 10.865 12.47C10.703 12.6605 10.52 12.8645 10.724 13.217C10.928 13.562 11.633 14.7125 12.671 15.6365C14.0105 16.829 15.0965 17.21 15.485 17.372C15.7745 17.492 16.1195 17.4635 16.331 17.2385C16.5995 16.949 16.931 16.469 17.2685 15.9965C17.5085 15.6575 17.8115 15.6155 18.1295 15.7355C18.4535 15.848 20.168 16.6955 20.5205 16.871C20.873 17.048 21.1055 17.132 21.191 17.2805C21.275 17.429 21.275 18.1265 20.9855 18.9455Z"
+                                    fill="currentColor" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_1652_9159">
+                                    <rect width="24" height="24" fill="white" transform="translate(2 2)"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        Request a Quote
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>

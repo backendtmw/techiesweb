@@ -1,0 +1,52 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap'); */
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('/assets/Fonts/gilroy/Gilroy-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('/assets/Fonts/gilroy/Gilroy-Bold.ttf') format('truetype');
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('/assets/Fonts/gilroy/Gilroy-Medium.ttf') format('truetype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('/assets/Fonts/gilroy/Gilroy-Light.ttf') format('truetype');
+  font-weight: 300;
+}
+
+@theme {
+  --font-Gilroy: "Gilroy";
+  --font-Manrope: "Manrope";
+  --font-Poppins: "Poppins";
+  --color-heading: #1e1e1e;
+  --color-para: #3b3b3d;
+  --color-para2: #a1a1a1;
+}
+
+@layer utilities {
+  .border-after-row > span:nth-child(2n) {
+    @apply border-b border-gray-200 pb-10 mb-10;
+  }
+   .text-stroke {
+    -webkit-text-stroke: 2px #1e1e1e;
+  }
+}
+.custom-border-rows > span:nth-child(-n+4) {
+  border-bottom: 1px solid #ebebeb;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+.custom-border-rows-forBenefits > span:nth-child(-n+2) {
+  border-bottom: 1px solid #ebebeb;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}

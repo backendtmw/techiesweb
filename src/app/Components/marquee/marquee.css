@@ -1,0 +1,50 @@
+.logo-strip {
+  overflow: hidden;
+  height: 80px; /* container height */
+  box-sizing: border-box;
+  line-height: 0;
+  background: white;
+  width: 100%;
+}
+
+.logo-strip__track {
+    display: flex !important;
+    width: 1000%;
+    animation: scrollLeft 20s linear infinite;
+}
+
+@media  (min-width: 890px) {
+  .logo-strip__track {
+    width: 200%;
+  }
+}
+
+.logo-strip__group {
+  display: flex !important;
+  justify-content: space-around;
+  box-sizing: border-box;
+  gap: 20px;
+}
+
+.logo-strip__logo {
+  height: 100px;
+  flex-shrink: 0;
+  margin: 0;
+  display: block;
+  filter: grayscale(0.6);
+  transition: filter 0.3s ease;
+}
+
+
+.logo-strip__logo:hover {
+  filter: grayscale(0);
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

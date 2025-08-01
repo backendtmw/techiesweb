@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+
+
+@theme {
+  --font-Manrope: "Manrope";
+  --color-heading: #1e1e1e;
+  --color-para: #3b3b3d;
+}

@@ -1,0 +1,17 @@
+<div class="flex flex-col gap-4">
+
+    <ng-container *ngIf="sanitizedVideoUrl; else showThumbnail">
+        <iframe [src]="sanitizedVideoUrl" width="100%" class="h-[250px] sm:h-[350px]  md:h-[300px] lg:h-[350px]" frameborder="0" allow="autoplay; fullscreen"
+            allowfullscreen>
+        </iframe>
+    </ng-container>
+
+    <ng-template #showThumbnail>
+        <img height="" [src]="thumbnail" alt="Video thumbnail" class="thumbnail object-cover h-[250px] sm:h-[350px] md:h-[300px] lg:h-[350px]" />
+    </ng-template>
+
+    <div class="card-content">
+        <h3 class="font-Manrope font-[300] text-[16.5px] sm:text-[17.5px]">{{ title }}</h3>
+        <p class="text-[#a7a5a1]   font-Manrope text-[13.5px] sm:text-[14px] mt-1">{{ description }}</p>
+    </div>
+</div>
